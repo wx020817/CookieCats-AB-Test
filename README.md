@@ -102,3 +102,16 @@ Cookie Cats 是一款移动端休闲游戏。游戏中设置了关卡门槛（Ga
 - `analysis.py`：数据读取、探索性分析、留存率计算及统计检验代码。
 - 原始数据集请通过上方 Kaggle 链接获取。
 
+## 数据可视化
+
+### 1. 不同实验组玩家游戏回合数分布
+
+![游戏回合数分布](figures/game_rounds_distribution.png)
+
+### 2. 不同实验组玩家留存率对比
+
+![留存率对比](figures/retention_comparison.png)
+
+### 3. 不同活跃层级玩家的7日留存率
+
+![活跃层级留存率](figures/activity_retention.png)

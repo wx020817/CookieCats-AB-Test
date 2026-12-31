@@ -1,21 +1,28 @@
 import pandas as pd
+from scipy.stats import chi2_contingency
+
+# ==============================
+# 1. 数据读取与初步检查
+# ==============================
 
 # 读取 CSV 文件
 df = pd.read_csv('cookie_cats.csv')
 
 # 查看前 5 行数据
+print("数据预览：")
 print(df.head())
-# 1. 查看数据有多少行、多少列
+
+# 查看数据规模
 print("数据规模：")
 print(df.shape)
 
-# 2. 查看每一列的数据类型
-print("数据类型：")
-print(df.dtypes)
-
-# 3. 查看数据的基本信息
+# 查看数据基本信息
 print("数据基本信息：")
 df.info()
+
+# 查看各字段的数据类型
+print("数据类型：")
+print(df.dtypes)
 
 # 检查重复行
 print("重复行数量：")
